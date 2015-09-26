@@ -7,6 +7,7 @@ The GCM is comprised of the following two elements:
 
 These two elements represent the *operational status* of component-based robot systems in an explicit, structured, and component model-independent manner.
 
-# Structural Elements
+## Structural Elements
+
 
 ## Semantics
