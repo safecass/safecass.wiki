@@ -2,12 +2,15 @@ The **Generic Component Model (GCM)** is a generic, abstract component model tha
 
 The GCM is comprised of the following two elements:
 
- * **Structural elements**
- * **Semantics** 
+ - **Structural elements**
+ - **Semantics** 
 
 These two elements represent the *operational status* of component-based robot systems in an explicit, structured, and component model-independent manner.
 
 ## Structural Elements
 
+![Structural elements of the Generic Component Model](https://raw.githubusercontent.com/wiki/safecass/safecass/images/gcm.png)
+
+![Internal processing pipeline of Generic Component Model](https://raw.githubusercontent.com/wiki/safecass/safecass/images/pipeline.png)
 
 ## Semantics
