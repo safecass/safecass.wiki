@@ -1,5 +1,3 @@
-These are papers that describe the design rationale of SAFECASS, or ones that directly and/or indirectly affected its design/approaches, in reverse chronological  order.  The first one published in 2015 is the most recent and complete material.
-
 **M. Y. Jung**, “*State-based Safety of Component-based Medical and Surgical Robot Systems*,” PhD thesis, The Johns Hopkins University, Baltimore, Maryland, USA, May. 2015<br>
 » <a href='https://drive.google.com/open?id=0BwGcEiVvK4n9RUJmSXhUYW90SG8' target='_blank'>PDF</a>
 
