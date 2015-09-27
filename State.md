@@ -10,7 +10,7 @@ The GCM defines three states that are adapted from the *dependability formalism*
 
 **Normal** is an initial state where no threat is present and the system is working properly and correctly as specified. **Warning** is an informative state where an error has not yet occurred but may possibly happen, and the system is still working properly up to some extent (e.g., degraded mode or performance). With this state, the system can have a chance to prevent errors in advance by reacting to events accordingly (e.g., fault prevention using prognostic information). **Error** is a state where the delivered service deviates from the correct service. 
 
-With these three states and transitions between two different states, we define the [GCM state machine](State Machine), which is an event-driven finite-state machine.
+With these three states and transitions between two different states, the GCM defines its [state machine](State Machine), which is an event-driven finite-state machine.  An instance of the GCM state machine is associated with each key element of the system and is defined as a [state variable](State Variable).   A set of state variables collectively captures and represents the run-time status of the system.
 
 ## Reference
 
