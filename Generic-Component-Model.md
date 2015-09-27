@@ -17,9 +17,7 @@ The *structural elements* of the GCM is an abstraction of various component mode
 
 A *connection* between a provided interface of one component and a required interface of another component defines service dependency between the two components.
 
-<center>
-  <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/gcm.png' width=170px alt='Structural elements of the Generic Component Model'>
-</center>
+<img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/gcm.png' width=170px alt='Structural elements of the Generic Component Model' style='margin-left: auto; margin-right: auto;'>
 
 ## Semantics
 
