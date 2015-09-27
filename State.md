@@ -1,6 +1,6 @@
 To represent the operational status in a generic and abstract manner, SAFECASS uses states as a means of abstraction.  States enable generic and expressive abstraction of the run-time information of the system, thereby allowing us to capture and describe various properties of the system in a comprehensive and consistent manner.
 
-The GCM defines three states that are adapted from the *dependability formalism* [1] of the dependable computing domain: *Normal*, *Warning*, and *Error*. 
+The GCM defines three states that are adapted from the *dependability formalism* [1,2] of the dependable computing domain: *Normal*, *Warning*, and *Error*.
 
 ## State Definition
 
@@ -14,4 +14,6 @@ With these three states and transitions between two different states, the GCM de
 
 ## Reference
 
-[1] A. Avizienis, J.-C. Laprie, B. Randell, and C. Landwehr, "Basic concepts and taxonomy of dependable and secure computing", *IEEE Trans. on Dependable and Secure Computing*, 1:11–33, Jan. 2004. | [Publisher](http://dx.doi.org/10.1109/TDSC.2004.2)
+[1] A. Avizienis, J.-C. Laprie, B. Randell, and C. Landwehr, “Basic concepts and taxonomy of dependable and secure computing”, *IEEE Trans. on Dependable and Secure Computing*, 1:11–33, Jan. 2004. | [Publisher](http://dx.doi.org/10.1109/TDSC.2004.2)
+
+[2] F. Salfner, M. Lenk, and M. Malek, “A survey of online failure prediction methods,” ACM Comput. Surv., vol. 42, no. 3, pp. 10:1–10:42, Mar. 2010
