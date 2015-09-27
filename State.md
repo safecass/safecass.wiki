@@ -1,1 +1,13 @@
-TODO: States
+To represent the operational status in a generic and abstract manner, SAFECASS uses states as a means of abstraction.  States enable generic and expressive abstraction of the run-time information of the system, thereby allowing us to capture and describe various properties of the system in a comprehensive and consistent manner.
+
+The GCM defines three states that are adapted from the *dependability formalism* [1] of the dependable computing domain: *Normal*, *Warning*, and *Error*. 
+
+## State Definition
+ * **Normal**: A state where no threat is present and the system is working properly as specified. * **Warning**: A state where an error has not yet occurred but may possibly happen.
+ * **Error**: A state where the delivered service deviates from the correct service.**Normal** is an initial state where no threat is present and the system is working properly and correctly as specified. **Warning** is an informative state where an error has not yet occurred but may possibly happen, and the system is still working properly up to some extent (e.g., degraded mode or performance). With this state, the system can have a chance to prevent errors in advance by reacting to events accordingly (e.g., fault prevention using prognostic information). **Error** is a state where the delivered service deviates from the correct service. 
+
+With these three states and transitions between two different states, we define the [GCM state machine](State Machine), which is an event-driven finite-state machine.
+
+## Reference
+
+[1] A. Avizienis, J.-C. Laprie, B. Randell, and C. Landwehr, "Basic concepts and taxonomy of dependable and secure computing", *IEEE Trans. on Dependable and Secure Computing*, 1:11–33, Jan. 2004.
