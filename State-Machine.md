@@ -9,7 +9,7 @@ A transition may or may not occur when an event is generated, and the state mach
 
 ## Transition Types
 
-Two types of state transitions are defined:
+The GCM state machine defines two types of state transitions:
 
  * **Error detection**: Normal → Warning or Error, Warning → Error
  * **Error recovery**: Error → Warning or Normal, Warning → Normal
