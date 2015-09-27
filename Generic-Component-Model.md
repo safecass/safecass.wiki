@@ -23,6 +23,6 @@ A *connection* between a provided interface of one component and a required inte
 
 The GCM adopts *states* as a means to generically represent the current status of component-based systems.  Specifically, the *state-based semantics* of the GCM systematically captures and represents the *operational status* of components with support for *error propagation* using its structural elements.
 
-The semantics is essentially represented by the **internal processing pipeline** where *inputs* from other components or from the environment are processed by *[filters](../Filter)*, which generate *[events](../Event)* that may possibly initiate *[state](../State)* changes.  The following figure illustrates this concept:
+The semantics is essentially represented by the **internal processing pipeline** where *inputs* from other components or from the environment are processed by [filters](../Filter), which generate [events](../Event) that may possibly initiate [state](../State) changes.  The following figure illustrates this concept:
 
 <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/pipeline.png' width=500 alt='Internal processing pipeline of the Generic Component Model' align='middle'>
