@@ -5,9 +5,7 @@ The **GCM state machine** is an event-driven finite-state machine with the three
 Transitions are defined between two different states; given a state, any state except the same state can be the next state.
 
 The GCM state machine does not explicitly define transitions to the same state, although the GCM handles such transitions by updating information about the event that initiated the last state transition.
-A transition may or may not occur when an event is generated, and the state machine maintains information about the event that caused the last state transition.
-
-Please refer to [event](Event) for more details about this event maintenance mechanism.
+A transition may or may not occur when an event is generated, and the state machine maintains information about the event that caused the last state transition.  Please refer to [event](Event) for more details about this event maintenance mechanism.
 
 ## Transition Types
 
