@@ -14,6 +14,6 @@ With these three states and transitions between two different states, the GCM de
 
 ## Reference
 
-[1] A. Avizienis, J.-C. Laprie, B. Randell, and C. Landwehr, “Basic concepts and taxonomy of dependable and secure computing”, *IEEE Trans. on Dependable and Secure Computing*, 1:11–33, Jan. 2004. | [Publisher](http://dx.doi.org/10.1109/TDSC.2004.2)
+[1] A. Avizienis, J.-C. Laprie, B. Randell, and C. Landwehr, “Basic concepts and taxonomy of dependable and secure computing”, *IEEE Trans. on Dependable and Secure Computing*, 1:11–33, Jan. 2004 | [Publisher](http://dx.doi.org/10.1109/TDSC.2004.2)
 
-[2] F. Salfner, M. Lenk, and M. Malek, “A survey of online failure prediction methods,” ACM Comput. Surv., vol. 42, no. 3, pp. 10:1–10:42, Mar. 2010
+[2] F. Salfner, M. Lenk, and M. Malek, “A survey of online failure prediction methods,” ACM Comput. Surv., vol. 42, no. 3, pp. 10:1–10:42, Mar. 2010 | [Publisher](http://dx.doi.org/10.1145/1670679.1670680)
