@@ -1,4 +1,14 @@
-TODO: State Variable
+The **GCM state variable** indicates the current state of the GCM state machine.  The GCM defines a set of state variables and associates each of them with each key element within the component in such a way that a complete set of these state variables represents the *instantaneous status* ("snapshot") of the entire system.  These key elements include the followings:
+
+ - GCM structural elements (i.e., provided interfaces and required interfaces)
+ - *Application*-specific algorithms or logic
+ - *Framework*-specific services provided by component frameworks
 
 <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/state-vars.png' alt='State Variables of the Generic Component Model (Component i, Required interface j, and Provided interface k)' style='text-align:center;' width=450>
 
+TODO:
+
+ - derived states vs. original states
+ - two layers
+ - state product operator
+ - extended component state 
