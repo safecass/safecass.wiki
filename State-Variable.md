@@ -6,6 +6,13 @@ The **GCM state variable** indicates the current state of the GCM state machine.
 
 <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/state-vars.png' alt='State Variables of the Generic Component Model (Component i, Required interface j, and Provided interface k)' style='text-align:center;' width=450>
 
+ - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_framework.png' height=17> : Framework state
+ - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_app.png' height=17> : Application state
+ - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_prv.png' height=18> : Provided interface state
+ - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_req.png' height=17> : Required interface state
+ - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_extended.png' height=17> : Extended state
+ - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_service.png' height=17> : Service state
+
 TODO:
 
  - derived states vs. original states
