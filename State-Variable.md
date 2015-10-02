@@ -12,8 +12,11 @@ For `i`-th component, `j`-th provided interface and `k`-th required interface of
  - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_app.png' height=17> : Application state
  - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_prv.png' height=18> : Provided interface state
  - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_req.png' height=16> : Required interface state
- - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_extended.png' height=15> : Extended state
- - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_service.png' height=16> : Service state
+
+In addition, two *derived* state variables are defined: the *extended* state variable and the *service* state variable.  These derived state variables *collectively* represent the overall status of a component and a set of provided interfaces, respectively.
+
+ - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_extended.png' height=15> : Extended state => Need to mention flexibility of definition
+ - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_service.png' height=16> : Service state => Need to mention service state dependencies
 
 TODO:
 
