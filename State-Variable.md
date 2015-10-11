@@ -6,18 +6,27 @@ The **GCM state variable** indicates the current state of the GCM state machine.
 
 <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/state-vars.png' alt='State Variables of the Generic Component Model (Component i, Required interface j, and Provided interface k)' style='text-align:center;' width=450>
 
-For the `j`-th provided interface and the `k`-th required interface of the `i`-th component, a set of state variables are defined as follows:
+For the `j`-th provided interface and the `k`-th required interface of the `i`-th component, a set of state variables are defined as follows (a parameter `t` that represents a time is omitted for simplicity):
 
  - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_framework.png' height=17> : Framework state
  - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_app.png' height=17> : Application state
  - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_prv.png' height=18> : Provided interface state
  - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_req.png' height=16> : Required interface state
 
-In addition, GCM defines the *derived* state variable that is not associated with an actual instance of the GCM state machine, but is derived from other state variables in order to *collectively* represent the overall status of multiple GCM state machines.  This type of variables is indicated by the hat symbol notation without a subscript.
+## State Product Operator
 
-There are two derived state variables:
+The GCM defines the state product operator, ⊗, that, given two states, chooses the one that is more “severe” (the severity increases in the order of Normal, Warning, and Error). This operator is used to “summarize” multiple states into one state at any level in the system (e.g., system-, component-, and interface-level), and plays a key role in error propagation from one component to another (refer to [Error Propagation](error-propagation)).
 
- - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_extended.png' height=15> : Extended state
- - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_service.png' height=16> : Service state
+## Derived State Variables
 
-The extended state represents the overall status of a component considering all the states of the entire set of state machines within a component.  The service state indicates whether or not a provided interface can provide its services considering its service dependencies.
+The GCM also defines another type of state variable, the **derived state variable**, that is not associated with an actual instance of the GCM state machine, but is derived from other state variables.  Using the state product operator, the derived state variables *collectively* represent the overall status of multiple GCM state machines with a single state.  This type of variables is indicated by the hat symbol notation without a subscript.
+
+There are two derived state variables (the `j`-th provided interface and the `k`-th required interface of the `i`-th component) :
+
+ - **Extended component state** (<img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_extended.png' height=15>) : Overall status of a component considering the entire set of states of the component
+ - **Service state** (<img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_service.png' height=16>) : Overall status of a provided interface indicating whether or not a provided interface can provide its services considering its service dependencies
+
+The definitions of these derived state variables are as follows:
+
+ - ![Extended component state](images/svar_ext_comp_state.png)
+ - ![Service state](images/svar_service_state.png)
