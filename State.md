@@ -12,7 +12,7 @@ The GCM defines three states that are adapted from the *dependability formalism*
 
 With these three states and transitions between two different states, the GCM defines its [state machine](State Machine), which is an event-driven finite-state machine.  An instance of the GCM state machine is associated with each key element of the system and is defined as a [state variable](State Variable).   A set of state variables collectively captures and represents the run-time status of the system.
 
-## Reference
+## References
 
 [1] A. Avizienis, J.-C. Laprie, B. Randell, and C. Landwehr, “Basic concepts and taxonomy of dependable and secure computing”, *IEEE Trans. on Dependable and Secure Computing*, 1:11–33, Jan. 2004 | [Publisher](http://dx.doi.org/10.1109/TDSC.2004.2)
 
