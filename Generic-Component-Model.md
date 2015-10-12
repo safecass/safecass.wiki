@@ -25,4 +25,4 @@ The GCM adopts *states* as a means to generically represent the current status o
 
 The semantics is essentially represented by the **internal processing pipeline** where *inputs* from other components or from the environment are processed by [filters](Filter), which generate [events](Event) that may possibly initiate [state](State) changes.  The following figure illustrates this concept:
 
-<img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/gcm/pipeline.png' width=500 alt='Internal processing pipeline of the Generic Component Model' align='middle'>
+![Internal processing pipeline of the Generic Component Model](images/gcm/pipeline.png)
