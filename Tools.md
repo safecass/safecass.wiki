@@ -10,4 +10,4 @@ TODO: Tool support in SAFECASS
 
 ## Timeline
 
-![](tool-timeline.png)
+![](images/safecass/tool-timeline.png)
