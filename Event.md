@@ -26,6 +26,7 @@ By convention, the name of a completion event has a prefix `/`. For example, a s
 It is not always possible to handle an event with a combination of an onset and a completion event. Some events do not necessarily cause adverse effects on the system, and thus the completion event is unnecessary or undefined. In such cases, completion events can be undefined because these events do not typically initiate state transitions.
 
 ## Outstanding Event
-Each instance of the GCM state machine maintains information about an onset event that caused the last state transition, and this event is called the **outstanding event**. The outstanding event is undefined if the current state is Normal; otherwise, it is set as the *latest onset event* that caused a state transition to the current state.
+
+Each instance of the GCM state machine maintains information about an onset event that caused the last state transition, and this event is called the **outstanding event**. The outstanding event is undefined if the current state is Normal; otherwise, it is set as the *latest onset event* that caused a state transition to the current state.
 
 The outstanding event changes if (1) a new GCM event of equal or higher severity occurs, or (2) the current outstanding event is resolved. This implies that newer GCM events of lower severity are not handled until the current outstanding event is resolved. Furthermore, the current outstanding event can change even if it is not resolved yet. The rationale is that handling the root cause of higher-priority events may also resolve the problems causing lower priority events.

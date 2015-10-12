@@ -4,14 +4,14 @@ The **GCM state variable** indicates the current state of the GCM state machine.
  - *Application*-specific algorithms or logic (e.g., sensor status, control logic status)
  - *Framework*-specific services provided by component frameworks (e.g., thread overrun status, status of message queue; for data exchange)
 
-<img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/state-vars.png' alt='State Variables of the Generic Component Model (Component i, Required interface j, and Provided interface k)' style='text-align:center;' width=450>
+<img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/gcm/state-vars.png' alt='State Variables of the Generic Component Model (Component i, Required interface j, and Provided interface k)' style='text-align:center;' width=450>
 
 For the `j`-th provided interface and the `k`-th required interface of the `i`-th component, a set of state variables are defined as follows (a parameter `t` that represents a time is omitted for simplicity):
 
- - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_framework.png' height=17> : Framework state
- - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_app.png' height=17> : Application state
- - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_prv.png' height=18> : Provided interface state
- - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_req.png' height=16> : Required interface state
+ - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/gcm/svar_framework.png' height=17> : Framework state
+ - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/gcm/svar_app.png' height=17> : Application state
+ - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/gcm/svar_prv.png' height=18> : Provided interface state
+ - <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/gcm/svar_req.png' height=16> : Required interface state
 
 ## State Product Operator
 
@@ -23,10 +23,10 @@ The GCM also defines another type of state variable, the **derived state variabl
 
 There are two derived state variables (the `j`-th provided interface and the `k`-th required interface of the `i`-th component) :
 
- - **Extended component state** (<img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_extended.png' height=15>) : Overall status of a component considering the entire set of states of the component
- - **Service state** (<img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/svar_service.png' height=16>) : Overall status of a provided interface indicating whether or not a provided interface can provide its services considering its service dependencies
+ - **Extended component state** (<img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/gcm/svar_extended.png' height=15>) : Overall status of a component considering the entire set of states of the component
+ - **Service state** (<img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/gcm/svar_service.png' height=16>) : Overall status of a provided interface indicating whether or not a provided interface can provide its services considering its service dependencies
 
 The definitions of these derived state variables are as follows:
 
- - ![Extended component state](images/svar_ext_comp_state.png)
- - ![Service state](images/svar_service_state.png)
+ - ![Extended component state](images/gcm/svar_ext_comp_state.png)
+ - ![Service state](images/gcm/svar_service_state.png)
