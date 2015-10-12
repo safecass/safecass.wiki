@@ -21,12 +21,15 @@ The GCM defines the state product operator, ⊗, that, given two states, chooses
 
 The GCM also defines another type of state variable, the **derived state variable**, that is not associated with an actual instance of the GCM state machine, but is derived from other state variables.  Using the state product operator, the derived state variables *collectively* represent the overall status of multiple GCM state machines with a single state.  This type of variables is indicated by the hat symbol notation without a subscript.
 
-There are two derived state variables (the `j`-th provided interface and the `k`-th required interface of the `i`-th component) :
+There are two derived state variables (the `j`-th provided interface of the `i`-th component) :
 
- - **Extended component state** (<img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/gcm/svar_extended.png' height=15>) : Overall status of a component considering the entire set of states of the component
- - **Service state** (<img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/gcm/svar_service.png' height=16>) : Overall status of a provided interface indicating whether or not a provided interface can provide its services considering its service dependencies
+ - **Extended component state**, <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/gcm/svar_extended.png' height=15> : Overall status of a component considering the entire set of states of the component
+ - **Service state**, <img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/gcm/svar_service.png' height=16> : Overall status of a provided interface indicating whether or not a provided interface can provide its services considering its service dependencies
 
 The definitions of these derived state variables are as follows:
 
- - ![Extended component state](images/gcm/svar_ext_comp_state.png)
- - ![Service state](images/gcm/svar_service_state.png)
+<img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/gcm/svar_ext_comp_state.png' width=500px alt='Framework Independence'>
+
+<img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/gcm/svar_service_state.png' width=290px alt='Service state'>
+
+where the terms between [ and ] indicate *optional*.
