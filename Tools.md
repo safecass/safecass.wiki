@@ -1,1 +1,13 @@
-Available tools: console, viewer, timeline
+TODO: Tool support in SAFECASS
+
+## Console
+
+<img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/safecass/tool-console.png' width=400px>
+
+## Viewer
+
+<img src='https://raw.githubusercontent.com/wiki/safecass/safecass/images/safecass/tool-viewer.png' width=550px>
+
+## Timeline
+
+![](tool-timeline.png)
