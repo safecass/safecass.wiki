@@ -17,4 +17,3 @@ SAFECASS (**S**afety **A**rchitecture **f**or **E**ngineering **C**omputer-**A**
  * [Tools](Tools)
  * Resources
   * [Publications](Publications)
-  * [References](References)
