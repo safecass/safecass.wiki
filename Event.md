@@ -6,11 +6,11 @@ The GCM event has five attributes:
 
 | Attribute   	| Definition                                         	| Determined at 	|
 |-------------	|----------------------------------------------------	|---------------	|
-| Name        	| Unique identifier                                  	| Design-time   	|
-| Severity    	| Relative degree of criticality                     	| Design-time   	|
-| Transitions 	| State transitions that may occur due to this event 	| Design-time   	|
-| Timestamp   	| Time when an event was detected or generated       	| Run-time      	|
-| Description 	| Extra information                                  	| Run-time              |
+| [Name](Event#name)        	| Unique identifier                                  	| Design-time   	|
+| [Severity](Event#severity)    	| Relative degree of criticality                     	| Design-time   	|
+| [Transitions](Event#transitions) 	| State transitions that may occur due to this event 	| Design-time   	|
+| [Timestamp](Event#timestamp)   	| Time when an event was detected or generated       	| Run-time      	|
+| [Description](Event#description) 	| Extra information                                  	| Run-time              |
 
 The first three attributes – name, severity, and transitions – are specified by the system designer as part of the system development process, whereas the other two – timestamp and description – are determined at run-time.
 
