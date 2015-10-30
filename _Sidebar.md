@@ -1,11 +1,16 @@
 ❏ [Home](Home)<br>
-❏ Design & Model<br>&nbsp;&nbsp;&nbsp;
-▪ [Design Approaches](Design-Approaches)<br>&nbsp;&nbsp;&nbsp;
-▪ [Generic Component Model](Generic-Component-Model)<br>&nbsp;&nbsp;&nbsp;
-▪ [State](State)<br>&nbsp;&nbsp;&nbsp;
-▪ [State Machine](State Machine)<br>&nbsp;&nbsp;&nbsp;
-▪ [State Variable](State Variable)<br>&nbsp;&nbsp;&nbsp;
-▪ [Event](Event)<br>&nbsp;&nbsp;&nbsp;
+❏ Design & Model<br>&nbsp;&nbsp;
+▪ [Design Approaches](Design-Approaches)<br>&nbsp;&nbsp;
+▪ [Generic Component Model](Generic-Component-Model)<br>&nbsp;&nbsp;
+▪ [State](State)<br>&nbsp;&nbsp;
+▪ [State Machine](State Machine)<br>&nbsp;&nbsp;
+▪ [State Variable](State Variable)<br>&nbsp;&nbsp;
+▪ [Event](Event)<br>&nbsp;&nbsp;&nbsp;&nbsp;
+▹ [Event Attributes](Event#event-attributes)<br>&nbsp;&nbsp;&nbsp;&nbsp;
+▹ [Onset & completion events](Event#onset-and-completion-events)<br>&nbsp;&nbsp;&nbsp;&nbsp;
+▹ [Outstanding event](Event#outstanding-event)<br>&nbsp;&nbsp;&nbsp;&nbsp;
+▹ [Event in SAFECASS](Event#events-in-safecass)<br>&nbsp;&nbsp;&nbsp;&nbsp;
+▹ [JSON Specification](Event#json-specification)<br>&nbsp;&nbsp;
 ▪ [Filter](Filter)<br>
 ❏ [Architecture](Architecture)<br>
 ❏ [Tools](Tools)<br>
