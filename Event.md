@@ -4,11 +4,13 @@ The **GCM event** initiates state changes. System designers define GCM events af
 
 The GCM event has five attributes:
 
- - *Name*: Unique identifier
- - *Severity*: Relative degree of criticality
- - *Transition*: State transitions that may occur due to this event
- - *Timestamp*: Time when an event was detected or generated
- - *Description*: Extra information
+| Attribute   	| Definition                                         	| Determined at 	|
+|-------------	|----------------------------------------------------	|---------------	|
+| Name        	| Unique identifier                                  	| Design-time   	|
+| Severity    	| Relative degree of criticality                     	| Design-time   	|
+| Transitions 	| State transitions that may occur due to this event 	| Design-time   	|
+| Timestamp   	| Time when an event was detected or generated       	| Run-time      	|
+| Description 	| Extra information                                  	| Run-time              |
 
 The first three attributes – name, severity, and transitions – are specified by the system designer as part of the system development process, whereas the other two – timestamp and description – are determined at run-time.
 
@@ -30,3 +32,19 @@ It is not always possible to handle an event with a combination of an onset and 
 Each instance of the GCM state machine maintains information about an onset event that caused the last state transition, and this event is called the **outstanding event**. The outstanding event is undefined if the current state is Normal; otherwise, it is set as the *latest onset event* that caused a state transition to the current state.
 
 The outstanding event changes if (1) a new GCM event of equal or higher severity occurs, or (2) the current outstanding event is resolved. This implies that newer GCM events of lower severity are not handled until the current outstanding event is resolved. Furthermore, the current outstanding event can change even if it is not resolved yet. The rationale is that handling the root cause of higher-priority events may also resolve the problems causing lower priority events.
+
+## Events in SAFECASS
+
+Within SAFECASS, GCM events are defined by [JSON](http://www.json.org).  Each attribute of the event can be defined as follows.
+
+### Name
+
+The name of a GCM event defines a unique ID of the event.  Although any arbitrary string can be used as a name, the convention is to use ``[prefix][component_name][description]``
+
+### Severity
+
+### Transitions
+
+### Timestamp
+
+### Description
