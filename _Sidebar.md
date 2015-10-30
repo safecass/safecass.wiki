@@ -9,9 +9,10 @@
 ▹ [Event Attributes](Event#event-attributes)<br>&nbsp;&nbsp;&nbsp;&nbsp;
 ▹ [Onset & completion events](Event#onset-and-completion-events)<br>&nbsp;&nbsp;&nbsp;&nbsp;
 ▹ [Outstanding event](Event#outstanding-event)<br>&nbsp;&nbsp;&nbsp;&nbsp;
-▹ [Event in SAFECASS](Event#events-in-safecass)<br>&nbsp;&nbsp;&nbsp;&nbsp;
-▹ [JSON Specification](Event#json-specification)<br>&nbsp;&nbsp;
 ▪ [Filter](Filter)<br>
-❏ [Architecture](Architecture)<br>
+❏ SAFECASS<br>&nbsp;&nbsp;
+▪ [Architecture](Architecture)<br>&nbsp;&nbsp;
+▪ [Event](SAFECASS Event)<br>&nbsp;&nbsp;&nbsp;&nbsp;
+▹ [JSON Specification](SAFECASS Event#json-specification)<br>
 ❏ [Tools](Tools)<br>
 ❏ [Publications](Publications)<br>
