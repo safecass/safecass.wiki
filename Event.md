@@ -4,13 +4,13 @@ The **GCM event** initiates state changes. System designers define GCM events af
 
 The GCM event has five attributes:
 
-| Attribute   	| Definition                                         	| Determined at 	|
-|-------------	|----------------------------------------------------	|---------------	|
-| [Name](Event#name)        	| Unique identifier                                  	| Design-time   	|
-| [Severity](Event#severity)    	| Relative degree of criticality                     	| Design-time   	|
-| [Transitions](Event#transitions) 	| State transitions that may occur due to this event 	| Design-time   	|
-| [Timestamp](Event#timestamp)   	| Time when an event was detected or generated       	| Run-time      	|
-| [Description](Event#description) 	| Extra information                                  	| Run-time              |
+| Attribute | Definition | Determined at |
+|---- |---- |---- |
+| [Name](Event#name) | Unique identifier | Design-time |
+| [Severity](Event#severity) | Relative degree of criticality | Design-time |
+| [Transitions](Event#transitions) | State transitions that may occur due to this event | Design-time |
+| [Timestamp](Event#timestamp) | Time when an event was detected or generated | Run-time |
+| [Description](Event#description) | Extra information | Run-time |
 
 The first three attributes – name, severity, and transitions – are specified by the system designer as part of the system development process, whereas the other two – timestamp and description – are determined at run-time.
 
@@ -35,7 +35,7 @@ The outstanding event changes if (1) a new GCM event of equal or higher severity
 
 ## Events in SAFECASS
 
-Within SAFECASS, GCM events are defined by [JSON](http://www.json.org).  Each attribute of the event can be defined as follows.
+Each attribute of the event is defined as follows.
 
 ### Name
 
@@ -71,3 +71,49 @@ NOTE: There is a plan to improve time-related facility by importing external lib
 ### Description
 
 The description can include additional information about an event (e.g., error description in human readable form).
+
+### JSON Specification
+
+In SAFECASS, GCM events are defined in the [JSON](http://www.json.org) format.  One GCM event is defined as a JSON object (``{`` ~ ``}``) and a set of GCM events are defined as a JSON array under the name ``event``.
+
+The following shows an example of a JSON specification that defines one warning event ``EVT_Component1_WARNING`` and one error event ``EVT_Component1_ERROR``:
+
+```javascript
+{
+  "event": [
+    // Warning event
+    {
+       // Name of events
+       "name"            : "EVT_Component1_WARNING",
+       // Severity (1-255)
+       // 1: lowest priority, ..., 255: highest priority
+       // 1-200: For application events
+       // 201-250: Reserved for framework events
+       // 251-255: For event broadcast
+       "severity"        : 10,
+       // Possible transitions:
+       // { "N2W" | "N2E" | "W2E" } for onset event
+       // { "E2N" | "E2W" | "W2N" } for completion event
+       "state_transition": [ "N2W" ]
+    },
+    {
+       "name"            : "/EVT_Component1_WARNING",
+       // severity of completion event should be the same as that of
+       // associated onset event
+       "severity"        : 10,
+       "state_transition": [ "W2N" ]
+    },
+    // Error event
+    {
+       "name"            : "EVT_Component1_ERROR",
+       "severity"        : 15,
+       "state_transition": [ "N2E", "W2E" ]
+    },
+    {
+       "name"            : "/EVT_Component1_ERROR",
+       "severity"        : 15,
+       "state_transition": [ "E2N", "W2N" ]
+    }
+  ]
+}
+```
