@@ -74,9 +74,9 @@ The description can include additional information about an event (e.g., error d
 
 ### JSON Specification
 
-In SAFECASS, GCM events are defined in the [JSON](http://www.json.org) format.  One GCM event is defined as a JSON object (``{`` ~ ``}``) and a set of GCM events are defined as a JSON array under the name ``event``.
+In SAFECASS, GCM events are defined in the [JSON](http://www.json.org) format.  One GCM event is defined as a JSON object and a set of GCM events are defined as a JSON array under the key name ``event``.
 
-The following shows an example of a JSON specification that defines one warning event ``EVT_Component1_WARNING`` and one error event ``EVT_Component1_ERROR``:
+The following shows an example of a JSON specification that defines a pair of warning events ``(/)EVT_Component1_WARNING`` and another pair of error events ``(/)EVT_Component1_ERROR``:
 
 ```javascript
 {
