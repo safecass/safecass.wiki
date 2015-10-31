@@ -23,7 +23,7 @@ The transition defines a set of possible state transitions that may occur due to
  * ``"N2W"``, ``"N2E"``, ``"W2E"`` for [onset events](Event#onset-and-completion-events)
  * ``"E2N"``, ``"E2W"``, ``"W2N"`` for [completion events](Event#onset-and-completion-events)
 
-Transitions to the same state, i.e., ``"N2N"``, ``"W2W"``, ``"E2E"``, are internally defined by SAFECASS when an event is registered.  SAFECASS uses these implicit transitions to handle the outstanding event.
+Transitions to the same state, i.e., ``"N2N"``, ``"W2W"``, ``"E2E"``, are internally defined by SAFECASS when an event is registered.  SAFECASS uses these implicit transitions to handle the [outstanding event](Event#outstanding-event).
 
 ## Timestamp
 
