@@ -20,8 +20,8 @@ The severity is the degree of criticality used for determining the relative prio
 
 The transition defines a set of possible state transitions that may occur due to an event, and each transition is represented as a pair of the current state and the next state. The [GCM state machine](State Machine) defines six possible transitions, which are represented as
 
- * ``"N2W"``, ``"N2E"``, ``"W2E"`` for [onset events](#onset-and-completion-events)
- * ``"E2N"``, ``"E2W"``, ``"W2N"`` for [completion events](#onset-and-completion-events)
+ * ``"N2W"``, ``"N2E"``, ``"W2E"`` for [onset events](Event#onset-and-completion-events)
+ * ``"E2N"``, ``"E2W"``, ``"W2N"`` for [completion events](Event#onset-and-completion-events)
 
 Transitions to the same state, i.e., ``"N2N"``, ``"W2W"``, ``"E2E"``, are internally defined by SAFECASS when an event is registered.  SAFECASS uses these implicit transitions to handle the outstanding event.
 
