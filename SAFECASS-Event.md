@@ -37,7 +37,7 @@ The description can include additional information about an event (e.g., error d
 
 # JSON Specification
 
-One GCM event is defined as a JSON object and a set of GCM events are defined as a JSON array under the key name ``event``.
+The GCM event is defined as a JSON object and multiple GCM events can be defined as a JSON array under the key name ``event``.
 
 The following shows an example of a JSON specification that defines a pair of warning events ``(/)EVT_Component1_WARNING`` and another pair of error events ``(/)EVT_Component1_ERROR``:
 
@@ -51,8 +51,8 @@ The following shows an example of a JSON specification that defines a pair of wa
        // Severity (1-255)
        // 1: lowest priority, ..., 255: highest priority
        // 1-200: For application events
-       // 201-250: Reserved for framework events
-       // 251-255: For event broadcast
+       // 201-250: For framework events
+       // 251-255: For broadcast events
        "severity"        : 10,
        // Possible transitions:
        // { "N2W" | "N2E" | "W2E" } for onset event
