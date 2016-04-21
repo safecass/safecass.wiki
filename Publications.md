@@ -1,4 +1,4 @@
-**M. Y. Jung** and P. Kazanzides, “*An architectural approach to safety of component-based robotic systems*,” IEEE Intl. Conf. on Robotics and Automation (ICRA) 2016, Accepted<br>
+**M. Y. Jung** and P. Kazanzides, “*An architectural approach to safety of component-based robotic systems*,” IEEE Intl. Conf. on Robotics and Automation (ICRA) 2016, To be published<br>
 
 **M. Y. Jung**, “*State-based Safety of Component-based Medical and Surgical Robot Systems*,” PhD thesis, The Johns Hopkins University, Baltimore, Maryland, USA, May. 2015<br>
 » <a href='https://drive.google.com/open?id=0BwGcEiVvK4n9RUJmSXhUYW90SG8' target='_blank'>PDF</a>
